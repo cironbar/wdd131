@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>SmartLearn | Learn Smarter, Not Harder</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="#home" data-page="home">
+                <img src="images/logo.jpg" alt="SmartLearn Logo: Education and Technology Icon" loading="lazy">
+                <h1>SmartLearn</h1>
+            </a>
+        </div>
+        <div class="cart-container">
+            <button id="cart-button" aria-label="View Shopping Cart">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+        </div>
+        <button id="menu-toggle" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#home" data-page="home">Home</a></li>
+                <li><a href="#catalog" data-page="catalog">Courses</a></li>
+                <li><a href="#contact" data-page="contact">Enroll</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home-content" class="page-content active">
+            <div class="hero">
+                <img src="images/hero.jpg" alt="A student working on modern code on a computer" loading="eager">
+                <div class="hero-overlay">
+                    <h2>Learn Smarter, Not Harder. Start Your Tech Career Today.</h2>
+                    <p>Access high-quality, project-based courses in coding, data science, and security.</p>
+                    <a href="#catalog" data-page="catalog" class="cta-button">Browse Courses</a>
+                </div>
+            </div>
+
+            <div class="why-us">
+                <h3>Why Choose SmartLearn?</h3>
+                <div class="features-grid">
+                    <div>
+                        <h4>Certified Instructors</h4>
+                        <p>Learn from industry professionals with real-world experience.</p>
+                    </div>
+                    <div>
+                        <h4>Flexible Schedule</h4>
+                        <p>Study at your own pace, anytime, anywhere in the world.</p>
+                    </div>
+                    <div>
+                        <h4>Job Ready Projects</h4>
+                        <p>Build a portfolio of practical projects to impress employers.</p>
+                    </div>
+                </div>
+                <img src="images/meeting.jpg" alt="A diverse team collaborating in an office" loading="lazy">
+            </div>
+        </section>
+
+        <section id="catalog-content" class="page-content hidden">
+            <div class="course-controls">
+                <h2>Our Technology Catalog</h2>
+                <div class="filter-group">
+                    <button id="filter-all" data-filter="all">View All</button>
+                    <button id="filter-beginner" data-filter="beginner">Beginner</button>
+                    <button id="filter-intermediate" data-filter="intermediate">Intermediate</button>
+                    <button id="filter-free" data-filter="free">Free Courses</button>
+                </div>
+            </div>
+            
+            <section id="course-list-container" class="course-list-grid">
+                </section>
+        </section>
+
+        <section id="contact-content" class="page-content hidden">
+            <div class="contact-form-section">
+                <h2>Ready to Enroll? Contact Us!</h2>
+                <form id="contact-form" method="get">
+                    <fieldset>
+                        <legend>Your Information</legend>
+                        <label for="name">Full Name:*</label>
+                        <input type="text" id="name" name="fullName" required>
+                        
+                        <label for="email">Email:*</label>
+                        <input type="email" id="email" name="emailAddress" required>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend>Course Interest</legend>
+                        <p>Which category interests you the most?</p>
+                        
+                        <input type="radio" id="webdev" name="category-interest" value="webdev">
+                        <label for="webdev">Frontend Web Development</label><br>
+                        
+                        <input type="radio" id="data" name="category-interest" value="data">
+                        <label for="data">Data Science & AI</label>
+                    </fieldset>
+                    
+                    <label for="message">Your Message (optional):</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                    
+                    <button type="submit">Submit Enrollment Inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> SmartLearn | All Rights Reserved| WDD131 | project | 🌸 Charles Ironbar 🌸 Nigeria</p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+        <p><a href="review.html">Content & Image References</a></p>
+    </footer>
+
+    
+</body>
+</html>

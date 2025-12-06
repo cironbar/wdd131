@@ -1,0 +1,306 @@
+/* --- World Standard Reset and Global Styles --- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    /* SmartLearn Color Palette for Repetition and Contrast */
+    --clr-primary: #004AAD; /* Deep Blue */
+    --clr-accent: #00BFA5; /* Teal */
+    --clr-light: #F8F8F8;
+    --clr-dark: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: var(--clr-light);
+    color: var(--clr-dark);
+}
+
+/* Accessibility: Focus indicator for keyboard navigation */
+a:focus, button:focus {
+    outline: 3px solid var(--clr-accent);
+    outline-offset: 2px;
+}
+
+main {
+    padding: 1rem;
+}
+
+/* Page management for the SPA model */
+.page-content.hidden {
+    display: none;
+}
+.page-content.active {
+    display: block;
+}
+
+/* --- Header and Navigation Styles --- */
+header {
+    background-color: var(--clr-primary);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+.logo-container img {
+    height: 40px; 
+    margin-right: 10px;
+    border-radius: 5px; /* Added for superb styling */
+}
+
+#menu-toggle {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: block;
+    padding: 0.5rem;
+}
+
+#main-nav ul {
+    list-style: none;
+    display: none; 
+    flex-direction: column;
+    position: absolute;
+    top: 65px; 
+    left: 0;
+    width: 100%;
+    background-color: var(--clr-primary);
+    z-index: 1000;
+}
+
+#main-nav.open ul {
+    display: flex; 
+}
+
+#main-nav a {
+    display: block;
+    padding: 1rem;
+    text-decoration: none;
+    color: white;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    transition: background-color 0.3s;
+}
+
+#main-nav a:hover {
+    background-color: #003a80; /* Slight hover effect */
+}
+
+/* --- Home Page (Hero) Styles --- */
+.hero {
+    position: relative;
+    max-height: 400px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    border-radius: 10px; /* Superb touch */
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: brightness(0.6); /* Darken image for better text contrast */
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    width: 90%;
+}
+
+.hero-overlay h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--clr-accent);
+    color: var(--clr-dark);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.cta-button:hover {
+    background-color: #009980;
+    color: white;
+}
+
+.why-us img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 2rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+/* --- Course Catalog Grid Styles --- */
+.course-list-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.course-card {
+    background-color: white;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Superb styling */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.course-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.course-card h3 {
+    color: var(--clr-primary);
+    margin-bottom: 0.5rem;
+}
+
+.course-card footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.course-card .price {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--clr-accent);
+}
+
+.add-to-cart-btn {
+    background-color: var(--clr-accent);
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.add-to-cart-btn:hover {
+    background-color: #009980;
+}
+
+
+/* --- Contact Form Styles --- */
+#contact-form {
+    padding: 2rem;
+    max-width: 90%;
+    margin: 2rem auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#contact-form fieldset {
+    border: 2px solid var(--clr-accent);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 6px;
+}
+/* ... (remaining form styles from previous step) ... */
+
+
+/* --- Footer Styles --- */
+footer {
+    background-color: var(--clr-dark);
+    color: var(--clr-light);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: var(--clr-accent);
+    text-decoration: none;
+}
+
+
+/* --- Media Queries (Responsiveness) --- */
+@media screen and (min-width: 768px) {
+    /* Header/Nav Desktop */
+    header {
+        padding: 1rem 3rem;
+    }
+    #menu-toggle {
+        display: none;
+    }
+    #main-nav ul {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        background: none;
+        top: auto;
+    }
+    #main-nav li {
+        margin-left: 1.5rem;
+    }
+    #main-nav a {
+        border-top: none;
+        padding: 0.5rem 0;
+    }
+
+    /* Course Catalog Grid Tablet */
+    .course-list-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .hero-overlay h2 {
+        font-size: 2.5rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    main {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    /* Course Catalog Grid Desktop */
+    .course-list-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+}
